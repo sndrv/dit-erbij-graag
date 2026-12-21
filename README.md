@@ -2,7 +2,7 @@
 
 Kits om online kijken naar je eigen hand te zetten.
 
-Ik maak kleine toepassingen die kijken op NPO Start en YouTube prettiger maken. De code deel ik niet: die zit vol persoonlijke keuzes. Wat ik wel deel is **de bedoeling en alles wat ik onderweg leerde**, als *kit*: een startprompt voor je eigen coding assistent plus de kennis die hij nodig heeft. Je assistent interviewt je, jij maakt je eigen keuzes en je bouwt je eigen versie.
+Ik maak kleine toepassingen die kijken op NPO Start en YouTube prettiger maken. De code deel ik niet: die zit vol persoonlijke keuzes. Wat ik wel deel is de bedoeling en alles wat ik onderweg leerde, als *kit*: een startprompt voor je eigen coding assistent plus de kennis die hij nodig heeft. Je assistent interviewt je, jij maakt je eigen keuzes en je bouwt je eigen versie.
 
 > Onafhankelijk project. Niet verbonden aan, goedgekeurd door of gelieerd aan NPO, YouTube of Google.
 
