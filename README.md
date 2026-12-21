@@ -19,6 +19,12 @@ Ik maak kleine toepassingen die kijken op NPO Start en YouTube prettiger maken. 
 2. Geef de prompt uit `START.md` aan je coding assistent (Claude Code, Cursor of vergelijkbaar).
 3. Beantwoord de vragen, keur het bouwplan goed en bouw in stappen. Je keuzes worden vastgelegd, zodat je later kunt doorgaan.
 
+## Bijdragen en licentie
+
+Deze repo is een bron om van te leren, geen samenwerkingsproject. Bijdragen zijn niet nodig en issues, discussies en wiki staan uit. Pak wat je nuttig vindt en maak er je eigen versie van.
+
+De teksten zijn vrijgegeven onder [CC0](LICENSE): je mag ze gebruiken, aanpassen en delen zonder voorwaarden en zonder mij te noemen.
+
 ## Opzet
 
 ```
